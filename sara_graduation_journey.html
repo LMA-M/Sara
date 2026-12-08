@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff4f5"><title>رحلة تخرّج سارة ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&display=swap');
+:root{--rose:#c96e88;--deep:#87536a;--pink:#f4b6c5;--cream:#fffaf3;--ink:#624b55;--gold:#e9c77c}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);font-family:'Baloo Bhaijaan 2',sans-serif;background:radial-gradient(circle at 15% 12%,#fff 0 5%,transparent 25%),linear-gradient(135deg,#fff6f3,#fff0f4 48%,#f8f2ff);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:240px;height:240px;border-radius:50%;filter:blur(50px);opacity:.4;pointer-events:none;z-index:-1}body:before{background:#f8c8d4;top:-90px;right:-70px}body:after{background:#d9c9f3;bottom:-100px;left:-80px}
+button{font:inherit;cursor:pointer;border:0}#app{width:min(100% - 24px,760px);margin:auto;padding:20px 0 45px}.topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;gap:10px}.brand{font-weight:800;color:var(--deep)}.music{display:flex;align-items:center;gap:7px;background:#fff9;border:1px solid #f1d7df;color:var(--deep);padding:8px 13px;border-radius:99px;font-size:13px}.disc{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#f9dce3}
+.track{height:7px;background:#ffffffb8;border-radius:99px;overflow:hidden;margin-bottom:25px}.bar{height:100%;width:0;background:linear-gradient(90deg,#e9a1b4,#e6c47e);border-radius:99px;transition:width .7s}
+.screen{display:none;animation:rise .6s ease both}.screen.active{display:block}@keyframes rise{from{opacity:0;transform:translateY(17px) scale(.985)}to{opacity:1;transform:none}}
+.panel{background:#fffaf0e8;border:1px solid white;box-shadow:0 18px 45px #a7677d29,inset 0 1px white;border-radius:30px;padding:clamp(20px,5vw,40px);text-align:center;position:relative;overflow:hidden}.panel:before{content:"";position:absolute;inset:8px;border:1px solid #f3dce0;border-radius:23px;pointer-events:none}
+.eyebrow{color:var(--rose);font-weight:800;font-size:14px}h1,h2,p{position:relative}h1{font-size:clamp(29px,6vw,45px);line-height:1.3;margin:8px 0 12px;color:var(--deep)}h2{font-size:clamp(23px,5vw,32px);line-height:1.4;margin:8px 0;color:var(--deep)}p{font-size:17px;line-height:1.9;margin:8px auto;max-width:570px}
+.art{width:min(100%,340px);display:block;margin:0 auto 8px;filter:drop-shadow(0 15px 12px #9f6b7c28)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:20px;padding:12px 27px;border-radius:17px;color:white;background:linear-gradient(135deg,#d9819b,#bd6684);box-shadow:0 8px 0 #a95774,0 13px 22px #bd66843a;transition:.18s;font-size:17px;font-weight:800;min-width:175px}.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(5px);box-shadow:0 3px 0 #a95774}.secondary{background:linear-gradient(135deg,#d7c9ec,#b8a5d8);box-shadow:0 7px 0 #9b88bd}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.qbox{text-align:right;margin:18px auto 0;max-width:580px}.tag{display:inline-flex;background:#fff0f3;color:#b3657e;border-radius:99px;padding:5px 13px;font-size:13px;font-weight:800}.question{font-size:clamp(21px,4.7vw,28px);line-height:1.55;font-weight:800;margin:12px 0 18px;color:#735363}.answers{display:grid;gap:11px}.answer{width:100%;text-align:right;background:linear-gradient(135deg,#fff,#fff7f6);border:1px solid #f0dce1;border-radius:18px;padding:14px 16px;color:#725363;font-size:17px;box-shadow:0 6px 15px #aa718012;transition:.2s;display:flex;align-items:center;gap:12px}.answer:hover{transform:translateY(-2px);border-color:#e6aabd}.answer .letter{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:12px;background:#fbe4e9;color:#b86d84;font-weight:800}.answer.selected{border:2px solid #d98ba2;background:#fff0f3}.reply{display:none;margin-top:14px;padding:13px 16px;border-radius:16px;background:#f8eff9;border:1px solid #e9d9ee;color:#795e86;line-height:1.8}.reply.show{display:block;animation:rise .3s}.next{display:none}.next.show{display:inline-flex}.note{font-size:12px;color:#b18e9b;margin-top:17px}
+.letter{background:linear-gradient(145deg,#fffefa,#fff8f1);border:1px solid #efdfcf;border-radius:20px;padding:clamp(18px,5vw,34px);text-align:right;box-shadow:inset 0 0 0 6px #fff,inset 0 0 0 7px #f3e4d9;position:relative;margin:20px auto 0;max-width:590px}.letter:after{content:"♡";position:absolute;left:18px;top:8px;color:#e6a7b5;font-size:24px}.letter p{font-size:17px;line-height:2.05;color:#725d5e}.sign{text-align:left;color:#b36d82;font-weight:800;font-size:19px}
+.spark{position:absolute;color:#e4bc65;animation:twinkle 2.4s infinite}@keyframes twinkle{50%{opacity:.3;transform:scale(.7) rotate(25deg)}}
+#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:20}#confetti i{position:absolute;top:-20px;width:9px;height:14px;border-radius:3px;animation:fall var(--dur) linear forwards;transform:rotate(var(--rot))}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(780deg);opacity:.15}}
+.footer{text-align:center;color:#b38f9c;font-size:12px;margin-top:20px}@media(max-width:520px){#app{padding-top:14px}.panel{border-radius:24px;padding:22px 16px}.panel:before{inset:6px;border-radius:19px}.answer{font-size:16px;padding:12px}.btn{width:100%;max-width:280px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style></head>
+<body><main id="app">
+<div class="topline"><div class="brand">♡ رحلة سارة الجميلة</div><button class="music" id="musicBtn"><span class="disc">♫</span><span id="musicLabel">شغّلي أجواء الاحتفال</span></button></div>
+<div class="track"><div class="bar" id="bar"></div></div>
+
+<section class="screen active" id="welcome"><div class="panel">
+<span class="spark" style="top:22px;right:30px">✦</span><span class="spark" style="top:65px;left:35px">✧</span>
+<svg class="art" viewBox="0 0 360 270" aria-label="ظرف وردي ثلاثي الأبعاد مرسوم">
+<defs><linearGradient id="env" x2="1" y2="1"><stop stop-color="#ffdce4"/><stop offset="1" stop-color="#e99caf"/></linearGradient><linearGradient id="flap" x2="0" y2="1"><stop stop-color="#fff0f2"/><stop offset="1" stop-color="#f4bdca"/></linearGradient><filter id="sh"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<ellipse cx="180" cy="222" rx="112" ry="17" fill="#b87c8e" opacity=".18" filter="url(#sh)"/>
+<g transform="rotate(-5 180 145)"><rect x="64" y="91" width="232" height="139" rx="22" fill="#d58a9d"/><rect x="64" y="82" width="232" height="139" rx="22" fill="url(#env)" stroke="#e7a8b8" stroke-width="2"/><path d="M66 101L180 185 294 101" fill="#f8cbd5"/><path d="M66 218l85-73 29 24 29-24 85 73" fill="#f4b9c7"/><path d="M66 101l114 77 114-77" fill="none" stroke="#ffeef1" stroke-width="3"/><rect x="157" y="132" width="46" height="46" rx="16" fill="#cf8196"/><path d="M180 165c-35-20-18-39 0-25 18-14 35 5 0 25" fill="#fff1e8"/></g>
+<g transform="translate(248 46)"><circle r="24" fill="#f6d58d"/><path d="M0-16C7-7 15-6 16 0 8 6 7 14 0 16-7 8-15 7-16 0-8-7-7-15 0-16" fill="#fff1bd"/><circle r="5" fill="#e9b968"/></g>
+<g fill="#e8a2b4"><path d="M47 77C30 51 56 39 64 62 74 39 99 53 77 78 66 89 57 89 47 77"/><path d="M285 65c-11-16 5-27 14-11 9-15 26-3 11 13-10 10-18 9-25-2"/></g><path d="M102 46l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#e9c77c"/></svg>
+<div class="eyebrow">A LITTLE SURPRISE FOR YOU</div><h1>أخيراً وصلنا لخط النهاية يا سارة! 🎓✨</h1><p>قبل ما تفتحين رسالة التخرج، خلينا نسترجع شوي من ذكريات الجامعة... مستعدة؟</p>
+<button class="btn" onclick="startJourney()">ابدئي الرحلة <span>←</span></button><div class="note">صُنعت هذه الرحلة بحب، لتشبه فرحتك تمامًا ♡</div>
+</div></section>
+
+<section class="screen" id="stage1"><div class="panel"><div class="eyebrow">ذكريات لا تُنسى · 01 / 03</div>
+<svg class="art" viewBox="0 0 340 190" aria-label="كوب قهوة ودفتر مرسومان">
+<ellipse cx="170" cy="163" rx="115" ry="13" fill="#c18d9d" opacity=".16"/>
+<g transform="translate(58 28) rotate(-7 65 70)"><rect width="132" height="123" rx="13" fill="#e8d7f1"/><rect x="7" y="6" width="118" height="110" rx="10" fill="#fffdf8"/><path d="M24 34h82M24 52h68M24 70h82M24 88h54" stroke="#e9bdca" stroke-width="4" stroke-linecap="round"/><path d="M20 15h45" stroke="#c9addd" stroke-width="6" stroke-linecap="round"/></g>
+<g transform="translate(180 35)"><ellipse cx="55" cy="113" rx="55" ry="9" fill="#b77e8d" opacity=".18"/><path d="M12 25h83l-8 77q-3 18-33 18t-34-18z" fill="#f4b6c5" stroke="#d98da2" stroke-width="3"/><path d="M95 42h17q23 0 18 26t-27 20" fill="none" stroke="#d98da2" stroke-width="10"/><ellipse cx="54" cy="26" rx="42" ry="10" fill="#fff0e5" stroke="#d98da2" stroke-width="3"/><ellipse cx="54" cy="26" rx="29" ry="6" fill="#8d5b54"/><path d="M43 19q-14-15 0-23M61 18q14-15 0-23" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/></g>
+<path d="M42 32l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#e9c77c"/></svg>
+<div class="qbox"><span class="tag">المرحلة الأولى · أيام الاختبارات</span><div class="question">تتذكرين ليالي الفاينل والضغط؟ وش كان منقذكِ الأول وقت المذاكرة؟</div>
+<div class="answers"><button class="answer" onclick="choose(this,1,'والقهوة تشهد إنكِ قدّها وقدود! ☕ كل ليلة مذاكرة كانت خطوة أقرب للحظة اللي تعيشينها اليوم.')"><span class="letter">أ</span>القهوة والسهر لآخر لحظة ☕</button><button class="answer" onclick="choose(this,1,'الترتيب سر النجاح من يومكِ! 📑 واضح إنكِ كنتِ تعرفين كيف تحوّلين الزحمة لإنجاز.')"><span class="letter">ب</span>التخطيط والملخصات المرتبة 📑</button></div><div class="reply" id="reply1"></div></div>
+<button class="btn next" id="next1" onclick="go('stage2',2)">كمّلي الذكريات ←</button></div></section>
+
+<section class="screen" id="stage2"><div class="panel"><div class="eyebrow">ذكريات لا تُنسى · 02 / 03</div>
+<svg class="art" viewBox="0 0 340 190" aria-label="كتب وأقلام كرتونية مرسومة"><ellipse cx="170" cy="162" rx="118" ry="12" fill="#b77e8d" opacity=".15"/>
+<g transform="translate(53 60) rotate(-8 75 45)"><rect y="26" width="138" height="67" rx="9" fill="#c6b4e5"/><rect x="6" y="18" width="132" height="67" rx="9" fill="#f3c2ce"/><rect x="12" y="10" width="124" height="67" rx="9" fill="#fff4e8"/><path d="M25 30h90M25 44h72M25 58h83" stroke="#e6b7c2" stroke-width="4" stroke-linecap="round"/><path d="M22 12v62" stroke="#e7c9a6" stroke-width="3"/></g>
+<g transform="translate(200 28) rotate(17 30 60)"><rect x="18" width="17" height="118" rx="8" fill="#e8c879"/><path d="M18 13h17M18 98h17" stroke="#fff2c7" stroke-width="4"/><path d="M18 0l8-15 9 15" fill="#d58b9e"/><path d="M26 118l-8-15h17z" fill="#d8b68d"/></g><path d="M75 25l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#e9c77c"/></svg>
+<div class="qbox"><span class="tag">المرحلة الثانية · مواقف الدراسة</span><div class="question">لما كان يطلع لكِ مشروع أو بحث مفاجئ، وش كانت ردة فعلكِ؟</div>
+<div class="answers"><button class="answer" onclick="choose(this,2,'وهذي موهبة بحد ذاتها! تعطين التوتر لحظته، وبعدين تخلّين إبداعك يتكلم عنكِ. ✨')"><span class="letter">أ</span>أتوتر شوي بعدين أبدع فيه ✨</button><button class="answer" onclick="choose(this,2,'واضح إنكِ تحبين تمسكين زمام الأمور! خطوة وراء خطوة، لين يصير الإنجاز حقيقة. 💪')"><span class="letter">ب</span>أقسم الشغل بهدوء وأخلصه قبل الوقت 💪</button></div><div class="reply" id="reply2"></div></div>
+<button class="btn next" id="next2" onclick="go('stage3',3)">باقي سؤال واحد ←</button></div></section>
+
+<section class="screen" id="stage3"><div class="panel"><div class="eyebrow">ذكريات لا تُنسى · 03 / 03</div>
+<svg class="art" viewBox="0 0 340 190" aria-label="قبعة تخرج وشهادة مرسومتان"><ellipse cx="170" cy="160" rx="108" ry="12" fill="#b77e8d" opacity=".16"/>
+<g transform="translate(55 27)"><path d="M10 65l112-39 112 39-112 40z" fill="#6d5878"/><path d="M10 65l112 40v27L10 92z" fill="#8a7196"/><path d="M234 65l-112 40v27l112-40z" fill="#76617f"/><path d="M122 26l112 39-112 40L10 65z" fill="#9a83a9" stroke="#bca9c8" stroke-width="3"/><path d="M234 65v54" stroke="#e9c77c" stroke-width="4"/><circle cx="234" cy="121" r="6" fill="#e9c77c"/></g>
+<g transform="translate(130 112) rotate(-9)"><rect width="86" height="48" rx="8" fill="#fff5e5" stroke="#e5cba7" stroke-width="2"/><path d="M15 15h56M15 25h44" stroke="#e5cba7" stroke-width="3" stroke-linecap="round"/><circle cx="67" cy="35" r="8" fill="#e9a5b5"/></g></svg>
+<div class="qbox"><span class="tag">المرحلة الثالثة · شعور التخرج</span><div class="question">الحين وأنتِ لابسة روب التخرج، وش أكثر شعور مسيطر عليكِ؟</div>
+<div class="answers"><button class="answer" onclick="choose(this,3,'ومن حقك تفخرين بنفسكِ، لأن وراء هاللحظة أيام طويلة من المحاولة والصبر. 🎓')"><span class="letter">أ</span>فخر كبير بكل تعب عدّى 🎓</button><button class="answer" onclick="choose(this,3,'وهذي أجمل بداية! اللي جاي يحمل لك فرصًا وأحلامًا جديدة تستاهل حماسك. 🚀')"><span class="letter">ب</span>حماس لبداية مرحلة جديدة ومشرقة 🚀</button></div><div class="reply" id="reply3"></div></div>
+<button class="btn next" id="next3" onclick="celebrate()">افتحي هديتكِ الأخيرة 🎁</button></div></section>
+
+<section class="screen" id="final"><div class="panel"><div class="eyebrow">THIS IS YOUR MOMENT</div>
+<svg class="art" viewBox="0 0 340 210" aria-label="كيكة وقبعة تخرج كرتونيتان مرسومتان"><ellipse cx="170" cy="183" rx="116" ry="13" fill="#b77e8d" opacity=".16"/>
+<g transform="translate(70 65)"><ellipse cx="100" cy="102" rx="100" ry="25" fill="#d78fa4"/><path d="M0 55q0-22 100-22t100 22v47q0 24-100 24T0 102z" fill="#fff0e6" stroke="#e8c4c6" stroke-width="3"/><ellipse cx="100" cy="55" rx="100" ry="24" fill="#fffaf3" stroke="#e8c4c6" stroke-width="3"/><path d="M12 58q10 17 22 0t23 0t23 0t23 0t23 0t23 0t23 0t23 0" fill="none" stroke="#e9a9ba" stroke-width="7" stroke-linecap="round"/><path d="M42 17q-8-20 7-27 15 12 7 27M95 14q-8-20 7-27 15 12 7 27M148 17q-8-20 7-27 15 12 7 27" fill="#e8a5b5"/></g>
+<g transform="translate(190 18) scale(.55)"><path d="M0 45h80l80 30-80 30L0 75z" fill="#76617f"/><path d="M80 75v50" stroke="#e9c77c" stroke-width="5"/><circle cx="80" cy="129" r="7" fill="#e9c77c"/></g><path d="M45 54l4 11 11 4-11 4-4 11-4-11-11-4 11-4zM290 100l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#e9c77c"/></svg>
+<h1>مبرووووك يا سارة! 🎓💗</h1><p>وصلتي للحظة اللي تستاهلينها بكل جدارة... وهذه رسالتك الخاصة.</p>
+<div class="letter"><div class="eyebrow">إلى سارة، بكل الحب ♡</div><h2>يا صاحبة الحلم الجميل...</h2>
+<p>اليوم مو مجرد يوم تخرّج، اليوم حكاية تعب وصبر وإصرار وصلت أخيرًا لأجمل فصولها.</p>
+<p>كل محاضرة، وكل اختبار، وكل لحظة شك أو تعب كانت جزءًا من الطريق اللي وصّلك لهنا. يمكن مرّت أيام حسّيتي فيها إن المشوار طويل، لكنك كملتي، واليوم صارت كل تلك الخطوات ذكرى تستحق الفخر.</p>
+<p>أتمنى تكون هذي الشهادة بداية لأيام أجمل، وفرص أكبر، وأحلام تتحقق وحدة وراء الثانية. لا تنسين أبدًا إنك قدّها، وإن القادم بإذن الله أجمل مما تتخيلين.</p>
+<p>ارفعي راسك واحتفلي بنفسك، لأنك تستاهلين كل التصفيق والفرح. ألف مبروك التخرج يا سارة، وعقبال كل نجاح تتمنينه. 🤍</p><div class="sign">بكل الفخر والمحبة، ♡</div></div>
+<div class="actions"><button class="btn" onclick="playChime()">اسمعي صوت الفرحة ♫</button><button class="btn secondary" onclick="restart()">إعادة الرحلة ↻</button></div><div class="note">زر الموسيقى بالأعلى يشغّل لحنًا احتفاليًا هادئًا من داخل الصفحة.</div>
+</div></section>
+<div class="footer">صُنعت لسارة لتبقى هذه اللحظة ذكرى جميلة ✦</div></main><div id="confetti"></div>
+<script>
+const ids=['welcome','stage1','stage2','stage3','final'];let musicOn=false,ctx=null,timer=null,index=0;
+function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle('active',x===id));window.scrollTo({top:0,behavior:'smooth'})}
+function startJourney(){document.getElementById('bar').style.width='25%';show('stage1')}
+function go(id,n){document.getElementById('bar').style.width=(n*25)+'%';show(id)}
+function choose(btn,n,msg){btn.parentElement.querySelectorAll('.answer').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');let r=document.getElementById('reply'+n);r.textContent=msg;r.classList.add('show');document.getElementById('next'+n).classList.add('show')}
+function audio(){if(!ctx)ctx=new(window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume();return ctx}
+function tone(f,d,t,v=.025){let c=audio(),o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.04);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+d+.03)}
+function playChime(){try{let t=audio().currentTime+.02;[659.25,783.99,987.77,1318.51].forEach((f,i)=>tone(f,.65,t+i*.14,.055))}catch(e){}}
+function startMusic(){try{audio();if(musicOn)return;musicOn=true;document.getElementById('musicLabel').textContent='إيقاف الموسيقى';let melody=[523.25,659.25,783.99,659.25,587.33,698.46,783.99,698.46,523.25,659.25,880,783.99];function play(){if(!musicOn)return;let t=audio().currentTime+.03,f=melody[index++%melody.length];tone(f,1.05,t,.018);tone(f/2,1.25,t,.009);timer=setTimeout(play,850)}play()}catch(e){document.getElementById('musicLabel').textContent='الصوت غير متاح'}}
+function stopMusic(){musicOn=false;clearTimeout(timer);document.getElementById('musicLabel').textContent='شغّلي أجواء الاحتفال'}
+document.getElementById('musicBtn').onclick=()=>musicOn?stopMusic():startMusic();
+function burst(){let root=document.getElementById('confetti');root.innerHTML='';let colors=['#e99caf','#e9c77c','#c9b6e5','#a9d8c6','#f4c8a7','#f7dce3'];for(let i=0;i<100;i++){let e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.background=colors[i%colors.length];e.style.setProperty('--dur',3+Math.random()*3+'s');e.style.setProperty('--drift',(Math.random()-.5)*220+'px');e.style.setProperty('--rot',Math.random()*180+'deg');e.style.animationDelay=Math.random()*.8+'s';root.appendChild(e)}setTimeout(()=>root.innerHTML='',6500)}
+function celebrate(){document.getElementById('bar').style.width='100%';show('final');burst();playChime();startMusic()}
+function restart(){stopMusic();[1,2,3].forEach(n=>{document.getElementById('reply'+n).classList.remove('show');document.getElementById('reply'+n).textContent='';document.getElementById('next'+n).classList.remove('show');document.querySelectorAll('#stage'+n+' .answer').forEach(b=>b.classList.remove('selected'))});document.getElementById('bar').style.width='0';show('welcome')}
+</script></body></html>
